@@ -1,0 +1,37 @@
+{
+  "rows": 2416,
+  "start": "2010-06-29",
+  "end": "2020-02-03",
+  "features": "multi",
+  "columns": [
+    "ret",
+    "range",
+    "vol_chg",
+    "ma_gap"
+  ],
+  "best_params": {
+    "SimpleRNN": {
+      "dropout": 0.3,
+      "lr": 0.01,
+      "units": 32
+    },
+    "LSTM": {
+      "dropout": 0.3,
+      "lr": 0.001,
+      "units": 16
+    }
+  },
+  "chosen": "LSTM",
+  "test_start": "2018-03-08",
+  "coverage": [
+    89.14893617021276,
+    89.36170212765957,
+    85.31914893617021
+  ],
+  "backtest": {
+    "strategy_return_%": 28.316137251657068,
+    "buy_and_hold_%": 66.27165056934037,
+    "days_in_market_%": 85.1063829787234,
+    "switches": 55.0
+  }
+}
